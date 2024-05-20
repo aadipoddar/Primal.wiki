@@ -1,6 +1,6 @@
 ![image](https://github.com/aadipoddar/Primal/assets/83405769/c674fe32-4050-4d37-b42d-c5a5de869a1c)
 
-## [Project](https://github.com/aadipoddar/Primal-Engine/wiki/Project-Dialog)
+## [Project](https://github.com/aadipoddar/Primal/wiki/Project-Dialog)
 The Project is the central data structure that holds everything together in a game Editor.
 Each Game Engine Project has to have One Scene and that scene can be empty.
 
